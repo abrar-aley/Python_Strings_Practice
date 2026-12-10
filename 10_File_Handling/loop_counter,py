@@ -1,0 +1,16 @@
+import os
+
+os.chdir("D:\\Learnings\\SANDBOX")
+
+Cline = 0
+
+with open("hello.txt", "r") as f:
+    while True:
+        line = f.readline()
+
+        if line == "":
+            break
+
+        Cline += 1
+
+print("No of lines =", Cline)
